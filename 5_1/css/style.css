@@ -1,0 +1,12 @@
+/* Global */
+/* ------------------------------------ */
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/visually-hidden.css";
+@import "/css/global/container.css";
+
+/* Blocks */
+/* ------------------------------------ */
+@import "blocks/header.css";
+@import "/css/blocks/gallery.css";
+@import "/css/blocks/description.css";

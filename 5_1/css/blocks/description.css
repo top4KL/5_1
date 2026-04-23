@@ -1,0 +1,72 @@
+.hero__description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  
+    align-items: center;     
+}
+
+.hero__description-link-text {
+    margin-left: 8px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.hero__description-title {
+   font-family: Fira Sans Extra Condensed;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 40px;
+    line-height: 44px;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.hero__description-list {
+    list-style: disc;
+    display: grid;
+    row-gap: 16px;
+    width: 315px;
+}
+
+.hero__description-item {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.switch__list {
+    display: flex;
+    gap: 40px;
+    margin-top: 100px;
+    list-style-type: none;
+}
+
+.switch__link {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.switch__link--second {
+    flex-direction: row-reverse;
+}
+
+.switch__link--second .switch__link-text {
+    text-align: left;
+}
+
+
+.switch__link-text {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+    line-height: 16px;
+    text-align: right;
+    color: #B68E6C;
+}
